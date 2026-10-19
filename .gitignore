@@ -1,0 +1,10 @@
+_ext/
+_tools/
+__pycache__/
+data/cache/
+.claude/settings.local.json
+# the code, outputs and findings are published; process docs stay on disk, outside version control
+*.md
+!/README.md
+!/benchmarks.md
+!/research/**/*.md
