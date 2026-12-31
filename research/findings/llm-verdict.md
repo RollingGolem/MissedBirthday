@@ -144,6 +144,6 @@ the margin. The target's margin is −3.708.
 - **A verdict, then its sentence.** The lead-in decides that a verdict comes and what " must" means. Two channels reach
   the verb: the evidence heads bring the event, 71% of its vote, and the occupation; MLP 10 reads one number summed
   from the lead-in's stance, the name and the occupation, and writes the verbs of an ending, " die" first.
-- **The parts add inside a reading, as the RNN's votes add inside a route** ([votes](https://github.com/Skyway1111/RNN432/blob/master/research/findings/votes.md)). The scene is the
+- **The parts add inside a reading, as the RNN's votes add inside a route** ([votes](https://github.com/RollingGolem/RNN432/blob/master/research/findings/votes.md)). The scene is the
   route, and within it the votes fit " die" at R² 0.980.
 - **Not yet explained:** the gate beyond head 8.8, and the tenth of MLP 10's number the parts' votes leave.

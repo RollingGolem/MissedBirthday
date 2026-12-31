@@ -16,7 +16,7 @@ WP = "{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}"
 BLIP = "{http://schemas.openxmlformats.org/drawingml/2006/main}blip"
 EMBED = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}embed"
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
-REPO = "https://github.com/Skyway1111/MissedBirthday"
+REPO = "https://github.com/RollingGolem/MissedBirthday"
 ALT = ("Inputs of three numbers drawn on a sphere. Dark lines mark ties between two of the three; the red points, where "
        "the network is wrong, hug those lines.")  # for images the .docx leaves undescribed
 HERE = Path(__file__).parent
@@ -111,7 +111,7 @@ page = f"""<!doctype html>
 {chr(10).join(parts)}
 </main>
 <footer>
-<p>The code, raw outputs and steps to reproduce every number: <a href="{REPO}">Skyway1111/MissedBirthday</a>.</p>
+<p>The code, raw outputs and steps to reproduce every number: <a href="{REPO}">RollingGolem/MissedBirthday</a>.</p>
 </footer>
 </body>
 </html>

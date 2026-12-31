@@ -40,7 +40,7 @@ times on the 2B at 8,192.
 The margins explain the tie. Summed slot effects fit the log-odds at corr 0.89 to 0.97 on every model
 ([llm-violence](llm-violence.md)), and GPT-2's tail is its votes on a curved scale ([llm-orders](llm-orders.md)), which
 an MLP on one-hot slots learns from uniform draws. The finder's structure adds a constant factor, as full understanding
-did on the RNN, 4.3 to 4.7 times over cross-entropy ([mode-mixture](https://github.com/Skyway1111/RNN432/blob/master/research/angles/mode-mixture.md)), not an edge that grows.
+did on the RNN, 4.3 to 4.7 times over cross-entropy ([mode-mixture](https://github.com/RollingGolem/RNN432/blob/master/research/angles/mode-mixture.md)), not an edge that grows.
 
 The 2B is harder for every method. At 2,048 passes only the finder reaches sampling at the top 1e-2 and 1e-5, and none
 does at the top 1e-3 or 1e-4. At 8,192 passes it clears sampling at every level, by 1 to 12% in the middle of the tail.
